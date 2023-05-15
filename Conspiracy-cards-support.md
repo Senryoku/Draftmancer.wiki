@@ -1,6 +1,6 @@
  - :white_check_mark:     : Implemented
- - :x:                    : Non-usable
  - :large_orange_diamond: : Partial, usable but not completely automated
+ - :x:                    : Non-usable
  - :heavy_minus_sign:     : Nothing to do
 
 | Card Name              | Status | Related Effects | Popularity (CubeCobra 05/05/2023)  | Notes |
