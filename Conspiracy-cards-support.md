@@ -1,3 +1,8 @@
+ - :white_check_mark:     : Implemented
+ - :x:                    : Non-usable
+ - :large_orange_diamond: : Partial, usable but not completely automated
+ - :heavy_minus_sign:     : Nothing to do
+
 | Card Name              | Status | Related Effects | Popularity (CubeCobra 05/05/2023)  | Notes |
 | ---------------------- | ------ | --------------- | ---------------------------------- | ----- |
 | [Aether Searcher       ](https://scryfall.com/search?q="Aether%20Searcher")            | :large_orange_diamond: | Reveal, :x:AetherSearcher                      | 1.16% | "Next card" clause is problematic, and already playable as is |
@@ -28,7 +33,3 @@
 | [Volatile Chimera      ](https://scryfall.com/search?q="Volatile%20Chimera")           | :heavy_minus_sign:     |                                             | 1.41% |  |
 | [Whispergear Sneak     ](https://scryfall.com/search?q="Whispergear%20Sneak")          | :x:                    | FaceUp                                      | 0.62% |  |
 
-:white_check_mark:     : Implemented
-:x:                    : Non-usable
-:large_orange_diamond: : Partial, usable but not completely automated
-:heavy_minus_sign:     : Nothing to do
