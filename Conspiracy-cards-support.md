@@ -24,10 +24,10 @@
 | [Lore Seeker           ](https://scryfall.com/search?q="Lore%20Seeker")                | :white_check_mark:     | Reveal, LoreSeeker                          | 2.92% |  |
 | [Lurking Automaton     ](https://scryfall.com/search?q="Lurking%20Automaton")          | :white_check_mark:     | Reveal, NoteDraftedCards                    | 1.02% |  |
 | [Noble Banneret        ](https://scryfall.com/search?q="Noble%20Banneret")             | :white_check_mark:     | FaceUp, NoteCreatureName                    | 0.45% |  |
-| [Paliano, the High City](https://scryfall.com/search?q="Paliano,%20the%20High%20City") | :large_orange_diamond: | Reveal                                      | 2.40% | Could automate the color marking |
+| [Paliano, the High City](https://scryfall.com/search?q="Paliano,%20the%20High%20City") | :white_check_mark: | Reveal, ChooseColors                                      | 2.40% | |
 | [Paliano Vanguard      ](https://scryfall.com/search?q="Paliano%20Vanguard")           | :white_check_mark:     | FaceUp, NoteCreatureTypes                   | 0.98% |  |
 | [Pyretic Hunter        ](https://scryfall.com/search?q="Pyretic%20Hunter")             | :white_check_mark:     | Reveal, NoteDraftedCards                    | 0.62% |  |
-| [Regicide              ](https://scryfall.com/search?q="Regicide")                     | :large_orange_diamond: | Reveal                                      | 1.79% | Could automate the color marking |
+| [Regicide              ](https://scryfall.com/search?q="Regicide")                     | :white_check_mark: | Reveal, ChooseColors                                      | 1.79% | |
 | [Smuggler Captain      ](https://scryfall.com/search?q="Smuggler%20Captain")           | :white_check_mark:     | FaceUp, NoteCardName                        | 0.95% |  |
 | [Spire Phantasm        ](https://scryfall.com/search?q="Spire%20Phantasm")             | :x:                    | Reveal                                      | 0.46% |  |
 | [Volatile Chimera      ](https://scryfall.com/search?q="Volatile%20Chimera")           | :heavy_minus_sign:     |                                             | 1.41% |  |
