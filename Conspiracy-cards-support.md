@@ -11,7 +11,7 @@
 | [Arcane Savant         ](https://scryfall.com/search?q="Arcane%20Savant")              | :heavy_minus_sign:     |                                             | 2.63% |  |
 | [Archdemon of Paliano  ](https://scryfall.com/search?q="Archdemon%20of%20Paliano")     | :x:                    | FaceUp, :x:ArchdemonOfPaliano                  | 0.74% |  |
 | [Caller of the Untamed ](https://scryfall.com/search?q="Caller%20of%20the%20Untamed")  | :heavy_minus_sign:     |                                             | 1.54% |  |
-| [Canal Dredger         ](https://scryfall.com/search?q="Canal%20Dredger")              | :white_check_mark:     | FaceUp, :x:CanalDredger                        | 1.36% | (Not live yet) |
+| [Canal Dredger         ](https://scryfall.com/search?q="Canal%20Dredger")              | :white_check_mark:     | FaceUp, CanalDredger                        | 1.36% | (Not live yet) |
 | [Cogwork Grinder       ](https://scryfall.com/search?q="Cogwork%20Grinder")            | :white_check_mark:     | FaceUp, RemoveDraftCard, CogworkGrinder     | 0.58% |  |
 | [Cogwork Librarian     ](https://scryfall.com/search?q="Cogwork%20Librarian")          | :white_check_mark:     | FaceUp, CogworkLibrarian                    | 5.51% |  |
 | [Cogwork Spy           ](https://scryfall.com/search?q="Cogwork%20Spy")                | :x:                    | Reveal, :x:CogworkSpy                          | 0.54% |  |
