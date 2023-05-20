@@ -9,7 +9,7 @@
 | [Agent of Acquisitions ](https://scryfall.com/search?q="Agent%20of%20Acquisitions")    | :white_check_mark:     | FaceUp, AgentOfAcquisitions                 | 1.73% |  |
 | [Animus of Predation   ](https://scryfall.com/search?q="Animus%20of%20Predation")      | :white_check_mark:     | FaceUp, RemoveDraftCard, AnimusOfPredation  | 0.80% |  |
 | [Arcane Savant         ](https://scryfall.com/search?q="Arcane%20Savant")              | :heavy_minus_sign:     |                                             | 2.63% |  |
-| [Archdemon of Paliano  ](https://scryfall.com/search?q="Archdemon%20of%20Paliano")     | :x:                    | FaceUp, :x:ArchdemonOfPaliano                  | 0.74% | Would require a way to send cards directly to player's deck; Reliably automatically passing the booster to the next player might be tricky with the current architecture |
+| [Archdemon of Paliano  ](https://scryfall.com/search?q="Archdemon%20of%20Paliano")     | :white_check_mark:     | FaceUp, ArchdemonOfPaliano                  | 0.74% | (Client notification could be improved) |
 | [Caller of the Untamed ](https://scryfall.com/search?q="Caller%20of%20the%20Untamed")  | :heavy_minus_sign:     |                                             | 1.54% |  |
 | [Canal Dredger         ](https://scryfall.com/search?q="Canal%20Dredger")              | :white_check_mark:     | FaceUp, CanalDredger                        | 1.36% | (Not live yet) |
 | [Cogwork Grinder       ](https://scryfall.com/search?q="Cogwork%20Grinder")            | :white_check_mark:     | FaceUp, RemoveDraftCard, CogworkGrinder     | 0.58% |  |
