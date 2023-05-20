@@ -31,5 +31,5 @@
 | [Smuggler Captain      ](https://scryfall.com/search?q="Smuggler%20Captain")           | :white_check_mark:     | FaceUp, NoteCardName                        | 0.95% |  |
 | [Spire Phantasm        ](https://scryfall.com/search?q="Spire%20Phantasm")             | :x:                    | Reveal                                      | 0.46% | Similar problem to Cogwork Spy, 'next pick from this booster pack' is problematic. |
 | [Volatile Chimera      ](https://scryfall.com/search?q="Volatile%20Chimera")           | :heavy_minus_sign:     |                                             | 1.41% |  |
-| [Whispergear Sneak     ](https://scryfall.com/search?q="Whispergear%20Sneak")          | :x:                    | FaceUp                                      | 0.62% | No way. |
+| [Whispergear Sneak     ](https://scryfall.com/search?q="Whispergear%20Sneak")          | :x:                    | FaceUp                                      | 0.62% | No way. Booster selection UI would be a mess. |
 
