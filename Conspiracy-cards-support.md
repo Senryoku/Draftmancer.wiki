@@ -31,5 +31,5 @@
 | [Smuggler Captain      ](https://scryfall.com/search?q="Smuggler%20Captain")           | :white_check_mark:     | FaceUp, NoteCardName                        | 0.95% |  |
 | [Spire Phantasm        ](https://scryfall.com/search?q="Spire%20Phantasm")             | :x:                    | Reveal                                      | 0.46% |  |
 | [Volatile Chimera      ](https://scryfall.com/search?q="Volatile%20Chimera")           | :heavy_minus_sign:     |                                             | 1.41% |  |
-| [Whispergear Sneak     ](https://scryfall.com/search?q="Whispergear%20Sneak")          | :x:                    | FaceUp                                      | 0.62% |  |
+| [Whispergear Sneak     ](https://scryfall.com/search?q="Whispergear%20Sneak")          | :x:                    | FaceUp                                      | 0.62% | No way. |
 
