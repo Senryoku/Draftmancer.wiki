@@ -5,7 +5,7 @@
 
 | Card Name              | Status | Related Effects | Popularity (CubeCobra 05/05/2023)  | Notes |
 | ---------------------- | ------ | --------------- | ---------------------------------- | ----- |
-| [Aether Searcher       ](https://scryfall.com/search?q="Aether%20Searcher")            | :large_orange_diamond: | Reveal, :x:AetherSearcher                      | 1.16% | "Next card" clause is problematic, and already playable as is |
+| [Aether Searcher       ](https://scryfall.com/search?q="Aether%20Searcher")            | :white_check_mark:     | Reveal, AetherSearcher                      | 1.16% | (Not live yet) |
 | [Agent of Acquisitions ](https://scryfall.com/search?q="Agent%20of%20Acquisitions")    | :white_check_mark:     | FaceUp, AgentOfAcquisitions                 | 1.73% |  |
 | [Animus of Predation   ](https://scryfall.com/search?q="Animus%20of%20Predation")      | :white_check_mark:     | FaceUp, RemoveDraftCard, AnimusOfPredation  | 0.80% |  |
 | [Arcane Savant         ](https://scryfall.com/search?q="Arcane%20Savant")              | :heavy_minus_sign:     |                                             | 2.63% |  |
