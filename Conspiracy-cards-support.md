@@ -9,12 +9,12 @@
 | [Agent of Acquisitions ](https://scryfall.com/search?q="Agent%20of%20Acquisitions")    | :white_check_mark:     | FaceUp, AgentOfAcquisitions                 | 1.73% |  |
 | [Animus of Predation   ](https://scryfall.com/search?q="Animus%20of%20Predation")      | :white_check_mark:     | FaceUp, RemoveDraftCard, AnimusOfPredation  | 0.80% |  |
 | [Arcane Savant         ](https://scryfall.com/search?q="Arcane%20Savant")              | :heavy_minus_sign:     |                                             | 2.63% |  |
-| [Archdemon of Paliano  ](https://scryfall.com/search?q="Archdemon%20of%20Paliano")     | :x:                    | FaceUp, :x:ArchdemonOfPaliano                  | 0.74% |  |
+| [Archdemon of Paliano  ](https://scryfall.com/search?q="Archdemon%20of%20Paliano")     | :x:                    | FaceUp, :x:ArchdemonOfPaliano                  | 0.74% | Would require a way to send cards directly to player's deck |
 | [Caller of the Untamed ](https://scryfall.com/search?q="Caller%20of%20the%20Untamed")  | :heavy_minus_sign:     |                                             | 1.54% |  |
 | [Canal Dredger         ](https://scryfall.com/search?q="Canal%20Dredger")              | :white_check_mark:     | FaceUp, CanalDredger                        | 1.36% | (Not live yet) |
 | [Cogwork Grinder       ](https://scryfall.com/search?q="Cogwork%20Grinder")            | :white_check_mark:     | FaceUp, RemoveDraftCard, CogworkGrinder     | 0.58% |  |
 | [Cogwork Librarian     ](https://scryfall.com/search?q="Cogwork%20Librarian")          | :white_check_mark:     | FaceUp, CogworkLibrarian                    | 5.51% |  |
-| [Cogwork Spy           ](https://scryfall.com/search?q="Cogwork%20Spy")                | :x:                    | Reveal, :x:CogworkSpy                          | 0.54% |  |
+| [Cogwork Spy           ](https://scryfall.com/search?q="Cogwork%20Spy")                | :x:                    | Reveal, :x:CogworkSpy                          | 0.54% | We can't really attach metadata to a booster; Linking the effect to the next player feels janky |
 | [Cogwork Tracker       ](https://scryfall.com/search?q="Cogwork%20Tracker")            | :white_check_mark:     | Reveal, NotePassingPlayer                   | 0.31% |  |
 | [Custodi Peacekeeper   ](https://scryfall.com/search?q="Custodi%20Peacekeeper")        | :white_check_mark:     | Reveal, NoteDraftedCards                    | 0.61% |  |
 | [Deal Broker           ](https://scryfall.com/search?q="Deal%20Broker")                | :large_orange_diamond: | FaceUp                                      | 2.96% | Could be automated, but it's really not worth it, especially when it's a lot of UI work and is already playable as is |
@@ -29,7 +29,7 @@
 | [Pyretic Hunter        ](https://scryfall.com/search?q="Pyretic%20Hunter")             | :white_check_mark:     | Reveal, NoteDraftedCards                    | 0.62% |  |
 | [Regicide              ](https://scryfall.com/search?q="Regicide")                     | :white_check_mark: | Reveal, ChooseColors                                      | 1.79% | (Not live yet) |
 | [Smuggler Captain      ](https://scryfall.com/search?q="Smuggler%20Captain")           | :white_check_mark:     | FaceUp, NoteCardName                        | 0.95% |  |
-| [Spire Phantasm        ](https://scryfall.com/search?q="Spire%20Phantasm")             | :x:                    | Reveal                                      | 0.46% |  |
+| [Spire Phantasm        ](https://scryfall.com/search?q="Spire%20Phantasm")             | :x:                    | Reveal                                      | 0.46% | Similar problem to Cogwork Spy, 'next pick from this booster pack' is problematic. |
 | [Volatile Chimera      ](https://scryfall.com/search?q="Volatile%20Chimera")           | :heavy_minus_sign:     |                                             | 1.41% |  |
 | [Whispergear Sneak     ](https://scryfall.com/search?q="Whispergear%20Sneak")          | :x:                    | FaceUp                                      | 0.62% | No way. |
 
