@@ -19,7 +19,7 @@
 | [Custodi Peacekeeper   ](https://scryfall.com/search?q="Custodi%20Peacekeeper")        | :white_check_mark:     | Reveal, NoteDraftedCards                    | 0.61% |  |
 | [Deal Broker           ](https://scryfall.com/search?q="Deal%20Broker")                | :large_orange_diamond: | FaceUp                                      | 2.96% | Could be automated, but it's really not worth it, especially when it's a lot of UI work and is already playable as is |
 | [Garbage Fire          ](https://scryfall.com/search?q="Garbage%20Fire")               | :white_check_mark:     | Reveal, NoteDraftedCards                    | 1.06% |  |
-| [Illusionary Informant ](https://scryfall.com/search?q="Illusionary%20Informant")      | :x:                    | FaceUp                                      | 0.59% |  |
+| [Illusionary Informant ](https://scryfall.com/search?q="Illusionary%20Informant")      | :x:                    | FaceUp                                      | 0.59% | Would require a separate way to activate, plus a way to select a player (maybe we could reuse the Canal Dredger UI) |
 | [Leovold's Operative   ](https://scryfall.com/search?q="Leovold's%20Operative")        | :white_check_mark:  | FaceUp, LeovoldsOperative                   | 1.12% |  |
 | [Lore Seeker           ](https://scryfall.com/search?q="Lore%20Seeker")                | :white_check_mark:     | Reveal, LoreSeeker                          | 2.92% |  |
 | [Lurking Automaton     ](https://scryfall.com/search?q="Lurking%20Automaton")          | :white_check_mark:     | Reveal, NoteDraftedCards                    | 1.02% |  |
