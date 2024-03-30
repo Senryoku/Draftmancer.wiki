@@ -7,7 +7,7 @@
 | ---------------------- | ------ | --------------- | ---------------------------------- | ----- |
 | [Aether Searcher       ](https://scryfall.com/search?q="Aether%20Searcher")            | :white_check_mark:     | Reveal, AetherSearcher                      | 1.16% |  |
 | [Agent of Acquisitions ](https://scryfall.com/search?q="Agent%20of%20Acquisitions")    | :white_check_mark:     | FaceUp, AgentOfAcquisitions                 | 1.73% |  |
-| [Animus of Predation   ](https://scryfall.com/search?q="Animus%20of%20Predation")      | :white_check_mark:     | FaceUp, RemoveDraftCard, AnimusOfPredation  | 0.80% |  |
+| [Animus of Predation   ](https://scryfall.com/search?q="Animus%20of%20Predation")      | :large_orange_diamond:     | FaceUp, RemoveDraftCard, TrackRemovedCardsNames  | 0.80% | Keywords aren't available |
 | [Arcane Savant         ](https://scryfall.com/search?q="Arcane%20Savant")              | :heavy_minus_sign:     |                                             | 2.63% |  |
 | [Archdemon of Paliano  ](https://scryfall.com/search?q="Archdemon%20of%20Paliano")     | :white_check_mark:     | FaceUp, ArchdemonOfPaliano                  | 0.74% | (Client notification could be improved) |
 | [Caller of the Untamed ](https://scryfall.com/search?q="Caller%20of%20the%20Untamed")  | :heavy_minus_sign:     |                                             | 1.54% |  |
