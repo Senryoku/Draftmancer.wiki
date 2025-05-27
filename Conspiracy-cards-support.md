@@ -6,7 +6,7 @@
 | Card Name              | Status | Related Effects | Popularity (CubeCobra 05/05/2023)  | Notes |
 | ---------------------- | ------ | --------------- | ---------------------------------- | ----- |
 | [Aether Searcher       ](https://scryfall.com/search?q="Aether%20Searcher")            | :white_check_mark:     | Reveal, AetherSearcher                      | 1.16% |  |
-| [Agent of Acquisitions ](https://scryfall.com/search?q="Agent%20of%20Acquisitions")    | :white_check_mark:     | FaceUp, AgentOfAcquisitions                 | 1.73% |  |
+| [Agent of Acquisitions ](https://scryfall.com/search?q="Agent%20of%20Acquisitions")    | :large_orange_diamond:     | FaceUp, AgentOfAcquisitions                 | 1.73% | The "one at a time" clause isn't correctly implemented |
 | [Animus of Predation   ](https://scryfall.com/search?q="Animus%20of%20Predation")      | :large_orange_diamond:     | FaceUp, RemoveDraftCard, TrackRemovedCardsNames  | 0.80% | Keywords aren't available |
 | [Arcane Savant         ](https://scryfall.com/search?q="Arcane%20Savant")              | :heavy_minus_sign:     |                                             | 2.63% |  |
 | [Archdemon of Paliano  ](https://scryfall.com/search?q="Archdemon%20of%20Paliano")     | :white_check_mark:     | FaceUp, ArchdemonOfPaliano                  | 0.74% | (Client notification could be improved) |
